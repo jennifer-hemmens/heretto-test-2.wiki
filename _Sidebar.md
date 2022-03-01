@@ -1,8 +1,4 @@
-[Review content in Heretto](/)
+[GitHub test](/)
 =====================
 
-## [Introduction](Introduction)
-
-## [Set up your account](Set-up-your-account)
-
-## [Insert comments](Insert-comments)
+## [How to test GitHub](How-to-test-GitHub)
