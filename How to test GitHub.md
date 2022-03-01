@@ -21,5 +21,5 @@ Learn how to test the Heretto <> GitHub connector.
 5.  And yet another step, just to test what it looks like.
 
 6.  
-Your content appears in your GitHub wiki.
+Your content appears in your GitHub wiki. I've changed a line of content to see what happens.
 
