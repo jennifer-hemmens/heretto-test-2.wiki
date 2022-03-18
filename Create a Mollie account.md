@@ -1,4 +1,4 @@
-Create a Mollie account to generate the API keys that you need to connect your Gambio shop with Mollie payment methods.
+Create a Mollie account to generate the API keys that you need to connect your Gambio shop with Mollie so that Mollie payment methods can be displayed in your checkout.
 
 <a id="anchor\_required\_info"/>
 
@@ -24,5 +24,5 @@ To create a Mollie account, follow the steps below.
 2.  Follow the procedure described in the Mollie Knowledge Base article [How do I create an account?](https://help.mollie.com/hc/en-us/articles/210709969-How-do-I-create-an-account-)
 
 
-You have created a Mollie account, and now have access to the API keys you need to connect Mollie to your Gambio shop.
+You can now log in to your Mollie account and access the API keys you need to connect Mollie to your Gambio shop.
 
