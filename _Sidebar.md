@@ -1,10 +1,4 @@
-[GitHub test](/)
+[GitHub test 2](/)
 =====================
 
-## testtopic
-  - [How to test GitHub](How-to-test-GitHub)
-
-## Troubleshooting
-  - [Test task](Test-task)
-
-## Getting started
+## Testing map
