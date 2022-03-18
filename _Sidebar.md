@@ -1,12 +1,4 @@
-[GitHub test](/)
+[](/)
 =====================
 
-## testtopic
-  - [How to test GitHub](How-to-test-GitHub)
-
-## Troubleshooting
-  - [Test task](Test-task)
-
-## Learning ditavals
-
-## Getting started
+## [Trying out the reuse elements](Trying-out-the-reuse-elements)
