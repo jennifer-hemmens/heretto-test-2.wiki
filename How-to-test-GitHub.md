@@ -14,7 +14,7 @@ Learn how to test the Heretto <> GitHub connector.
 
 2.  On the map, click **Publish** and select the GitHub scenario.
 
-3.  This is yet another procedure step that includes an inline <img src="1294c860-7540-11ec-894a-0242600059f2.png" filter=invert(100%) width=20px /> icon.
+3.  This is yet another procedure step that includes an inline <img src="1294c860-7540-11ec-894a-0242600059f2.png" style="filter:invert(100%);" width=20px /> icon.
 
 4.  And below this step, I've added a screenshot:![](7b4965f0-5b28-11ec-af65-02426ae7396c.png)Let's see how that renders.
 
